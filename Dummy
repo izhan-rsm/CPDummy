@@ -1,0 +1,31 @@
+{
+    "values": [
+        {
+            "serviceLine": "FFS",
+            "clientType": "Accounting",
+            "reportingFramework": "Something",
+            "id": 322702,
+            "name": "basic-text.pdf",
+            "periodStartDate": "2026-03-17",
+            "periodEndDate": "2026-08-17"
+        },
+        {
+            "serviceLine": "FFS",
+            "clientType": "Consulting",
+            "reportingFramework": "Something",
+            "id": 313202,
+            "name": "Testing client portal.txt",
+            "periodStartDate": "2026-03-17",
+            "periodEndDate": "2026-08-17"
+        },
+        {
+            "serviceLine": "CT",
+            "clientType": "Accounting",
+            "reportingFramework": "Something",
+            "id": 314135,
+            "name": "TestUpload.txt",
+            "periodStartDate": "2026-03-17",
+            "periodEndDate": "2026-08-17"
+        }
+    ]
+}
